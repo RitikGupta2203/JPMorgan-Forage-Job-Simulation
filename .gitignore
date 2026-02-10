@@ -42,3 +42,6 @@ build/
 
 # But keep Maven wrapper jar
 !.mvn/wrapper/maven-wrapper.jar
+# ignore binaries
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
