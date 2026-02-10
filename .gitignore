@@ -33,3 +33,12 @@ build/
 
 ### VS Code ###
 .vscode/
+
+
+# Ignore built artifacts / binaries
+*.jar
+*.war
+*.ear
+
+# But keep Maven wrapper jar
+!.mvn/wrapper/maven-wrapper.jar
